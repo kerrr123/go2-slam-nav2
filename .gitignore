@@ -1,0 +1,18 @@
+# ROS 2 colcon build artifacts
+build/
+install/
+log/
+
+# Large slam_toolbox serialized binary maps
+maps/*.posegraph
+maps/*.data
+
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+.DS_Store
