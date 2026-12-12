@@ -21,7 +21,7 @@ def generate_launch_description():
 
     robot_desc = ParameterValue(Command(["xacro ", LaunchConfiguration("urdf_path")]))
 
-    # 加载机器人的urdf文件
+    #加载机器人的urdf文件
     robot_state_publisher = Node(
         package="robot_state_publisher",
         executable="robot_state_publisher",
