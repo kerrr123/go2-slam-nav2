@@ -6,7 +6,7 @@
 
 ---
 
-## ✨ 主要功能与改进
+## ✨ 主要功能
 
 - **底层驱动与状态转换（`go2_driver`）**：
   - 将 Go2 原生 `/utlidar/robot_pose`、`/lf/sportmodestate`、`/lf/lowstate` 转换为标准 `/odom`（含真实 `twist` 速度与 `yaw_speed`）、`/imu`（四元数 `[w,x,y,z] -> [x,y,z,w]`）、`/joint_states` 与 `odom -> base_footprint -> base_link` TF 链。
@@ -78,6 +78,3 @@ ros2 launch go2_navigation2 go2_nav2.launch.py enable_twist_bridge:=true
 
 ---
 
-## 🙏 鸣谢
-
-本项目在开源仓库 [FishPlusDragon/unitree-go2-slam-toolbox](https://github.com/FishPlusDragon/unitree-go2-slam-toolbox) 的基础上进行了工程清理、驱动完善、纯 2D Nav2 全栈补齐与真机安全调优，感谢原作者的开源贡献！
